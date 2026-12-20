@@ -7,8 +7,8 @@
 **Движок для собственных сайтов: очень высокая визуальная плотность (анимации, 3D, частицы) — и при этом кадровый бюджет слабого устройства и загрузка < 1 с до первого contentful paint.**
 
 [![Live Demo](https://img.shields.io/badge/Демо-bansheee46.github.io%2Fsilene-a3e635?style=for-the-badge&logo=githubpages&logoColor=black)](https://bansheee46.github.io/silene/)
-[![Release](https://img.shields.io/badge/release-r1.0.0--rc.2-9dff36?style=flat-square)](SILENE.md)
-[![Engine](https://img.shields.io/badge/%40silene%2Fengine-ESM_·_zero_deps-111111?style=flat-square)](engine/package.json)
+[![Spec](https://img.shields.io/badge/spec-v1.0-9dff36?style=flat-square)](SILENE.md)
+[![Engine](https://img.shields.io/badge/%40silene%2Fengine-v0.1.0_·_ESM_·_zero_deps-111111?style=flat-square)](engine/package.json)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=white)](test_site/package.json)
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite&logoColor=white)](test_site/package.json)
 [![License](https://img.shields.io/badge/license-Apache_2.0-2ea44f?style=flat-square)](LICENSE)
