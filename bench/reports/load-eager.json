@@ -1,0 +1,20 @@
+{
+  "profile": "eager",
+  "config": {
+    "url": "http://127.0.0.1:5173/?eager=1",
+    "cpuRate": 1
+  },
+  "load": {
+    "fcp": 1204,
+    "fp": 328,
+    "lcp": 1204,
+    "lcpCount": 1
+  },
+  "nav": {
+    "domContentLoadedMs": 307.39999999990687,
+    "loadEventMs": 881.7000000001863,
+    "resourceCount": 73,
+    "transferredBytes": 18900
+  },
+  "domNodes": 3263
+}

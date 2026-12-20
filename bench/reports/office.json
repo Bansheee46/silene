@@ -1,0 +1,1074 @@
+{
+  "profile": "office",
+  "config": {
+    "url": "http://127.0.0.1:5173/",
+    "viewport": {
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "mobile": false
+    },
+    "cpuRate": 1
+  },
+  "timing": {
+    "fcpMs": 912,
+    "fpMs": 912,
+    "lcpMs": null,
+    "domContentLoadedMs": 108.20000000018626,
+    "loadEventMs": 227,
+    "responseEndMs": 3.5,
+    "resourceCount": 73,
+    "transferredBytes": 48649,
+    "decodedBytes": 2590044
+  },
+  "report": {
+    "timestamp": "2026-12-13T19:25:02.830Z",
+    "grade": "D",
+    "verdict": "The engine is winning. Reduce chaos or upgrade the meat.",
+    "stats": {
+      "frames": 7,
+      "duration": 4449.8,
+      "avg": 3.319017188400349,
+      "min": 1.3333333333333333,
+      "max": 15.015015015015138,
+      "p50": 1.3636983499249946,
+      "p95": 15.015015015015138,
+      "p99": 15.015015015015138,
+      "spread": 13.681681681681804,
+      "jitter": 97.6285714285715,
+      "stddev": 4.774973391255826,
+      "dropped": 7,
+      "longFrames": 7,
+      "histogram": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "p50Ms": 733.3000000000011,
+      "p95Ms": 750,
+      "p99Ms": 750,
+      "bestMs": 66.59999999999945,
+      "worstMs": 750,
+      "sub16": 0,
+      "mid16to33": 0,
+      "mid33to50": 0,
+      "over50": 7
+    },
+    "histogram": [
+      7,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sections": [
+      {
+        "title": "DEVICE / HARDWARE",
+        "rows": [
+          [
+            "USER AGENT",
+            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36"
+          ],
+          [
+            "BROWSER",
+            "Chrome 151.0.0.0"
+          ],
+          [
+            "OS",
+            "Linux"
+          ],
+          [
+            "PLATFORM",
+            "Linux x86_64"
+          ],
+          [
+            "VENDOR",
+            "Google Inc."
+          ],
+          [
+            "ARCHITECTURE",
+            "x86"
+          ],
+          [
+            "BITNESS",
+            "64-bit"
+          ],
+          [
+            "MODEL",
+            "n/a"
+          ],
+          [
+            "PLATFORM VERSION",
+            "n/a"
+          ],
+          [
+            "LOGICAL CORES",
+            "12"
+          ],
+          [
+            "DEVICE MEMORY",
+            "16 GB"
+          ],
+          [
+            "SCREEN RESOLUTION",
+            "800 × 600"
+          ],
+          [
+            "AVAILABLE SCREEN",
+            "800 × 600"
+          ],
+          [
+            "COLOR DEPTH",
+            "24 bit"
+          ],
+          [
+            "PIXEL DEPTH",
+            "24 bit"
+          ],
+          [
+            "DEVICE PIXEL RATIO",
+            "1.00"
+          ],
+          [
+            "CSS VIEWPORT",
+            "1280 × 800"
+          ],
+          [
+            "TOUCH POINTS",
+            "0"
+          ],
+          [
+            "LANGUAGE",
+            "ru-RU"
+          ],
+          [
+            "ALL LANGUAGES",
+            "ru-RU, ru, en-US, en"
+          ],
+          [
+            "TIMEZONE",
+            "Europe/Moscow"
+          ],
+          [
+            "ONLINE",
+            "YES"
+          ],
+          [
+            "COOKIES",
+            "ENABLED"
+          ],
+          [
+            "DO NOT TRACK",
+            "UNSPECIFIED"
+          ],
+          [
+            "NETWORK TYPE",
+            "4g"
+          ],
+          [
+            "DOWNLINK",
+            "1.5 Mb/s"
+          ],
+          [
+            "RTT",
+            "100 ms"
+          ],
+          [
+            "DATA SAVER",
+            "OFF"
+          ],
+          [
+            "VISIBILITY",
+            "visible"
+          ],
+          [
+            "ORIENTATION",
+            "landscape-primary"
+          ],
+          [
+            "BACKDROP FILTER",
+            "SUPPORTED"
+          ],
+          [
+            "CSS GRID",
+            "SUPPORTED"
+          ],
+          [
+            "WEBGL",
+            "YES / WebGL 1.0 (OpenGL ES 2.0 Chromium)"
+          ],
+          [
+            "WEBGL VENDOR",
+            "WebKit"
+          ],
+          [
+            "WEBGL RENDERER",
+            "WebKit WebGL"
+          ],
+          [
+            "UNMASKED VENDOR",
+            "Google Inc. (Google)"
+          ],
+          [
+            "UNMASKED RENDERER",
+            "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+          ],
+          [
+            "MAX TEXTURE SIZE",
+            "8192 px"
+          ],
+          [
+            "MAX RENDERBUFFER",
+            "8192 px"
+          ],
+          [
+            "WEBGL EXTENSIONS",
+            "35"
+          ],
+          [
+            "WEBGL SHADING LANGUAGE",
+            "WebGL GLSL ES 1.0 (OpenGL ES GLSL ES 1.0 Chromium)"
+          ],
+          [
+            "WEBGL2 AVAILABLE",
+            "NO"
+          ],
+          [
+            "MAX VERTEX ATTRIBS",
+            "16"
+          ],
+          [
+            "MAX VARYING VECTORS",
+            "31"
+          ],
+          [
+            "MAX FRAGMENT UNIFORMS",
+            "4096"
+          ],
+          [
+            "MAX COMBINED TEXTURES",
+            "64"
+          ],
+          [
+            "MAX CUBE TEXTURE",
+            "16384 px"
+          ],
+          [
+            "DEPTH BITS",
+            "24"
+          ],
+          [
+            "STENCIL BITS",
+            "0"
+          ],
+          [
+            "ALIASED LINE RANGE",
+            "1,1"
+          ],
+          [
+            "ALIASED POINT RANGE",
+            "1,1023"
+          ],
+          [
+            "CANVAS 2D",
+            "YES"
+          ],
+          [
+            "OFFSCREEN CANVAS",
+            "YES"
+          ],
+          [
+            "WEB WORKER",
+            "YES"
+          ],
+          [
+            "SERVICE WORKER",
+            "YES"
+          ],
+          [
+            "WEBASSEMBLY",
+            "YES"
+          ],
+          [
+            "WEBGPU",
+            "YES"
+          ],
+          [
+            "SHARED MEMORY",
+            "NOT ISOLATED"
+          ],
+          [
+            "LOCAL STORAGE",
+            "YES"
+          ],
+          [
+            "SESSION STORAGE",
+            "YES"
+          ],
+          [
+            "INDEXEDDB",
+            "YES"
+          ],
+          [
+            "CACHE API",
+            "YES"
+          ],
+          [
+            "CLIPBOARD",
+            "YES"
+          ],
+          [
+            "GEOLOCATION",
+            "YES"
+          ],
+          [
+            "VIBRATION",
+            "YES"
+          ],
+          [
+            "MEDIA DEVICES",
+            "YES"
+          ],
+          [
+            "PERFORMANCE MEMORY",
+            "YES"
+          ],
+          [
+            "LONG TASK OBSERVER",
+            "YES"
+          ],
+          [
+            "PAINT TIMING",
+            "YES"
+          ],
+          [
+            "RESIZE OBSERVER",
+            "YES"
+          ],
+          [
+            "INTERSECTION OBSERVER",
+            "YES"
+          ],
+          [
+            "MUTATION OBSERVER",
+            "YES"
+          ],
+          [
+            "REDUCED MOTION",
+            "OFF"
+          ],
+          [
+            "COLOR SCHEME",
+            "LIGHT"
+          ],
+          [
+            "FORCED COLORS",
+            "OFF"
+          ],
+          [
+            "HIGH CONTRAST",
+            "OFF"
+          ],
+          [
+            "COLOR GAMUT P3",
+            "NO"
+          ],
+          [
+            "HIGH DYNAMIC RANGE",
+            "NO"
+          ],
+          [
+            "HOVER CAPABLE",
+            "NO"
+          ],
+          [
+            "FINE POINTER",
+            "NO"
+          ],
+          [
+            "ORIENTATION ANGLE",
+            "0"
+          ],
+          [
+            "OUTER WINDOW",
+            "1280 × 800"
+          ],
+          [
+            "VISUAL VIEWPORT",
+            "1280 × 800"
+          ],
+          [
+            "VIEWPORT SCALE",
+            "1.00"
+          ],
+          [
+            "BATTERY LEVEL",
+            "100%"
+          ],
+          [
+            "BATTERY STATE",
+            "CHARGING"
+          ],
+          [
+            "WEBGL2",
+            "NO"
+          ]
+        ]
+      },
+      {
+        "title": "FRAME TELEMETRY",
+        "rows": [
+          [
+            "SAMPLED FRAMES",
+            "7"
+          ],
+          [
+            "SAMPLE WINDOW",
+            "4.45 s"
+          ],
+          [
+            "AVERAGE FPS",
+            "3.3"
+          ],
+          [
+            "MINIMUM FPS",
+            "1.3"
+          ],
+          [
+            "MAXIMUM FPS",
+            "15.0"
+          ],
+          [
+            "FPS SPREAD (Δ)",
+            "13.7"
+          ],
+          [
+            "FPS RANGE RATIO",
+            "11.26"
+          ],
+          [
+            "MEDIAN FPS (P50)",
+            "1.4"
+          ],
+          [
+            "P95 FPS",
+            "15.0"
+          ],
+          [
+            "P99 FPS",
+            "15.0"
+          ],
+          [
+            "STD DEVIATION",
+            "4.77"
+          ],
+          [
+            "SMOOTHNESS INDEX",
+            "0.57"
+          ],
+          [
+            "FRAME JITTER",
+            "97.63 ms"
+          ],
+          [
+            "AVG FRAME TIME",
+            "635.69 ms"
+          ],
+          [
+            "BEST FRAME",
+            "66.60 ms"
+          ],
+          [
+            "WORST FRAME",
+            "750.00 ms"
+          ],
+          [
+            "P50 FRAME TIME",
+            "733.30 ms"
+          ],
+          [
+            "P95 FRAME TIME",
+            "750.00 ms"
+          ],
+          [
+            "P99 FRAME TIME",
+            "750.00 ms"
+          ],
+          [
+            "SUB-16.7MS FRAMES",
+            "0"
+          ],
+          [
+            "16.7–33.3MS FRAMES",
+            "0"
+          ],
+          [
+            "33.3–50MS FRAMES",
+            "0"
+          ],
+          [
+            "OVER-50MS FRAMES",
+            "7"
+          ],
+          [
+            "DROPPED FRAMES (>33ms)",
+            "7"
+          ],
+          [
+            "LONG FRAMES (>50ms)",
+            "7"
+          ],
+          [
+            "DROP RATE",
+            "100.0%"
+          ],
+          [
+            "BUDGET OVERRUN RATE",
+            "100.0%"
+          ],
+          [
+            "FRAME CONSISTENCY",
+            "0.0%"
+          ],
+          [
+            "STABILITY SCORE",
+            "71 / 100"
+          ]
+        ]
+      },
+      {
+        "title": "MEMORY / HEAP",
+        "rows": [
+          [
+            "JS HEAP USED",
+            "16.0 MB"
+          ],
+          [
+            "JS HEAP TOTAL",
+            "24.6 MB"
+          ],
+          [
+            "JS HEAP LIMIT",
+            "4.09 GB"
+          ],
+          [
+            "JS HEAP FREE",
+            "4.08 GB"
+          ],
+          [
+            "HEAP UTILIZATION",
+            "0.4%"
+          ],
+          [
+            "HEAP GROWTH",
+            "4.6 MB"
+          ],
+          [
+            "HEAP BASELINE",
+            "11.4 MB"
+          ],
+          [
+            "MEMORY API",
+            "AVAILABLE"
+          ],
+          [
+            "PERFORMANCE ENTRIES",
+            "94"
+          ],
+          [
+            "RESOURCE ENTRIES",
+            "73"
+          ]
+        ]
+      },
+      {
+        "title": "NETWORK / RESOURCES",
+        "rows": [
+          [
+            "RESOURCE COUNT",
+            "73"
+          ],
+          [
+            "TRANSFERRED",
+            "47.5 KB"
+          ],
+          [
+            "DECODED SIZE",
+            "2.5 MB"
+          ],
+          [
+            "AVG RESOURCE TIME",
+            "15.3 ms"
+          ],
+          [
+            "MEDIAN RESOURCE TIME",
+            "13.7 ms"
+          ],
+          [
+            "SLOWEST RESOURCE",
+            "45.3 ms · chunk-36CNJZTX.js?v=972a4b0b"
+          ],
+          [
+            "FASTEST RESOURCE",
+            "1.1 ms · tiers.mjs"
+          ],
+          [
+            "LARGEST RESOURCE",
+            "29.3 KB · ParticleNetwork.tsx?t=1797189897311"
+          ],
+          [
+            "AVG TRANSFER SIZE",
+            "666 B"
+          ],
+          [
+            "CACHED / 0-BYTE",
+            "10"
+          ],
+          [
+            "HTTPS RESOURCES",
+            "1"
+          ],
+          [
+            "HTTP RESOURCES",
+            "72"
+          ],
+          [
+            "UNIQUE ORIGINS",
+            "2"
+          ],
+          [
+            "INITIATOR MIX",
+            "script:72 css:1"
+          ]
+        ]
+      },
+      {
+        "title": "TIMINGS / LOAD",
+        "rows": [
+          [
+            "TIME TO FIRST PAINT",
+            "912.0 ms"
+          ],
+          [
+            "FIRST CONTENTFUL PAINT",
+            "912.0 ms"
+          ],
+          [
+            "DNS LOOKUP",
+            "0.0 ms"
+          ],
+          [
+            "TCP CONNECT",
+            "0.0 ms"
+          ],
+          [
+            "TLS / SECURE CONNECT",
+            "0.0 ms"
+          ],
+          [
+            "SERVER RESPONSE",
+            "1.1 ms"
+          ],
+          [
+            "RESPONSE DOWNLOAD",
+            "0.8 ms"
+          ],
+          [
+            "DOM BUILD TIME",
+            "6.2 ms"
+          ],
+          [
+            "DOM INTERACTIVE",
+            "9.7 ms"
+          ],
+          [
+            "DOM CONTENT LOADED",
+            "108.2 ms"
+          ],
+          [
+            "LOAD COMPLETE",
+            "227.0 ms"
+          ],
+          [
+            "LOAD EVENT DURATION",
+            "13.0 ms"
+          ],
+          [
+            "REDIRECT COUNT",
+            "0"
+          ],
+          [
+            "REDIRECT TIME",
+            "0.0 ms"
+          ],
+          [
+            "NAVIGATION TYPE",
+            "navigate"
+          ],
+          [
+            "HTTP STATUS",
+            "200"
+          ],
+          [
+            "PROTOCOL",
+            ""
+          ],
+          [
+            "DOCUMENT TRANSFER",
+            "300 B"
+          ],
+          [
+            "DOCUMENT DECODED",
+            "1.0 KB"
+          ],
+          [
+            "REFERRER",
+            "NONE"
+          ],
+          [
+            "SESSION UPTIME",
+            "12.9 s"
+          ]
+        ]
+      },
+      {
+        "title": "SITE INTERNALS",
+        "rows": [
+          [
+            "DOM NODES",
+            "3288"
+          ],
+          [
+            "TEXT NODES",
+            "569"
+          ],
+          [
+            "MAX DOM DEPTH",
+            "10"
+          ],
+          [
+            "ELEMENTS WITH CLASS",
+            "2891"
+          ],
+          [
+            "ELEMENTS WITH ID",
+            "12"
+          ],
+          [
+            "IMAGES",
+            "0"
+          ],
+          [
+            "LINKS",
+            "36"
+          ],
+          [
+            "SCRIPTS",
+            "3"
+          ],
+          [
+            "IFRAMES",
+            "0"
+          ],
+          [
+            "SVG ELEMENTS",
+            "32"
+          ],
+          [
+            "CANVAS LAYERS",
+            "7"
+          ],
+          [
+            "CANVAS PIXELS",
+            "12,395,793 px²"
+          ],
+          [
+            "INLINE STYLED NODES",
+            "2506"
+          ],
+          [
+            "ACTIVE WEB ANIMATIONS",
+            "3049"
+          ],
+          [
+            "GSAP TIMELINE CHILDREN",
+            "46"
+          ],
+          [
+            "STYLE SHEETS",
+            "8"
+          ],
+          [
+            "CSS RULE COUNT",
+            "708"
+          ],
+          [
+            "DOCUMENT HEIGHT",
+            "9827 px"
+          ],
+          [
+            "DOCUMENT WIDTH",
+            "1299 px"
+          ],
+          [
+            "BODY SCROLL SIZE",
+            "1299 × 9827"
+          ],
+          [
+            "SCROLL POSITION",
+            "0 px"
+          ],
+          [
+            "SCROLL PROGRESS",
+            "0%"
+          ],
+          [
+            "FOCUSED ELEMENT",
+            "body"
+          ],
+          [
+            "LONG TASKS",
+            "7"
+          ],
+          [
+            "LONG TASK TIME",
+            "500.0 ms"
+          ],
+          [
+            "LAYOUT SHIFTS",
+            "4"
+          ]
+        ]
+      },
+      {
+        "title": "INPUT / INTERACTION",
+        "rows": [
+          [
+            "POINTER DOWN EVENTS",
+            "0"
+          ],
+          [
+            "KEY DOWN EVENTS",
+            "2"
+          ],
+          [
+            "SCROLL EVENTS",
+            "0"
+          ],
+          [
+            "LAST INPUT",
+            "129 ms ago"
+          ],
+          [
+            "ACTIVE ELEMENT",
+            "body"
+          ],
+          [
+            "HOVER CAPABLE",
+            "NO"
+          ],
+          [
+            "FINE POINTER",
+            "NO"
+          ],
+          [
+            "SCROLL PROGRESS",
+            "0%"
+          ]
+        ]
+      },
+      {
+        "title": "RENDER PIPELINE",
+        "rows": [
+          [
+            "UNMASKED GPU",
+            "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+          ],
+          [
+            "GPU VENDOR",
+            "Google Inc. (Google)"
+          ],
+          [
+            "WEBGL VERSION",
+            "YES / WebGL 1.0 (OpenGL ES 2.0 Chromium)"
+          ],
+          [
+            "WEBGL2",
+            "NO"
+          ],
+          [
+            "MAX TEXTURE",
+            "8192 px"
+          ],
+          [
+            "WEBGL EXTENSIONS",
+            "35"
+          ],
+          [
+            "DEVICE PIXEL RATIO",
+            "1.00"
+          ],
+          [
+            "COLOR DEPTH",
+            "24 bit"
+          ],
+          [
+            "CANVAS LAYERS",
+            "7"
+          ],
+          [
+            "ACTIVE ANIMATIONS",
+            "3049"
+          ]
+        ]
+      },
+      {
+        "title": "CAPABILITIES / STORAGE",
+        "rows": [
+          [
+            "LOCAL STORAGE",
+            "YES"
+          ],
+          [
+            "SESSION STORAGE",
+            "YES"
+          ],
+          [
+            "INDEXEDDB",
+            "YES"
+          ],
+          [
+            "CACHE API",
+            "YES"
+          ],
+          [
+            "SERVICE WORKER",
+            "YES"
+          ],
+          [
+            "WEB WORKER",
+            "YES"
+          ],
+          [
+            "WEBASSEMBLY",
+            "YES"
+          ],
+          [
+            "WEBGPU",
+            "YES"
+          ],
+          [
+            "SHARED MEMORY",
+            "NOT ISOLATED"
+          ],
+          [
+            "CLIPBOARD",
+            "YES"
+          ],
+          [
+            "GEOLOCATION",
+            "YES"
+          ],
+          [
+            "MEDIA DEVICES",
+            "YES"
+          ],
+          [
+            "OFFSCREEN CANVAS",
+            "YES"
+          ]
+        ]
+      },
+      {
+        "title": "USER PREFERENCES",
+        "rows": [
+          [
+            "REDUCED MOTION",
+            "OFF"
+          ],
+          [
+            "COLOR SCHEME",
+            "LIGHT"
+          ],
+          [
+            "FORCED COLORS",
+            "OFF"
+          ],
+          [
+            "HIGH CONTRAST",
+            "OFF"
+          ],
+          [
+            "COLOR GAMUT P3",
+            "NO"
+          ],
+          [
+            "HIGH DYNAMIC RANGE",
+            "NO"
+          ],
+          [
+            "LANGUAGE",
+            "ru-RU"
+          ],
+          [
+            "TIMEZONE",
+            "Europe/Moscow"
+          ]
+        ]
+      },
+      {
+        "title": "STRESS PROFILE",
+        "rows": [
+          [
+            "FX COMPONENTS",
+            "21"
+          ],
+          [
+            "MICRO ANIMATION LOOPS",
+            "100+"
+          ],
+          [
+            "AMBIENT SPECKS",
+            "48"
+          ],
+          [
+            "OVERDRIVE STATE",
+            "STANDBY"
+          ],
+          [
+            "AUDIO ENGINE",
+            "OFFLINE"
+          ],
+          [
+            "CHAOS SPEED",
+            "1"
+          ],
+          [
+            "PARTICLE DENSITY",
+            "1"
+          ],
+          [
+            "SPECTRAL HUE",
+            "0deg"
+          ],
+          [
+            "GLITCH RATE",
+            "1"
+          ],
+          [
+            "SCROLL VELOCITY VAR",
+            "1.00"
+          ],
+          [
+            "RENDER BUDGET",
+            "UNBOUNDED"
+          ]
+        ]
+      }
+    ]
+  }
+}

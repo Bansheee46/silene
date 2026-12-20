@@ -1,0 +1,34 @@
+{
+  "profile": "gc",
+  "url": "http://127.0.0.1:5173/?fx=gc",
+  "particleStats": {},
+  "tier": {
+    "tier": 0,
+    "tierName": "nokia",
+    "frameEwmaMs": 52.19201338555857,
+    "p50Ms": 50,
+    "p95Ms": 116.69999999999982,
+    "p99Ms": 450,
+    "samples": 99
+  },
+  "wallMs": 3503,
+  "delta": {
+    "frames": 441,
+    "callbackMs": 1201.3000000030734,
+    "longFrames": 0,
+    "longTasks": 0,
+    "longTaskMs": 0
+  },
+  "perSecond": {
+    "frames": 125.89209249214959,
+    "callbackMs": 342.93462746305266,
+    "longFrames": 0,
+    "longTasks": 0,
+    "longTaskMs": 0
+  },
+  "callbackMsPerFrame": 2.724036281186107,
+  "longTaskMsPerSecond": 0,
+  "longTaskByContainer": {
+    "unknown": 6
+  }
+}

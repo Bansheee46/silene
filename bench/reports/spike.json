@@ -1,0 +1,105 @@
+{
+  "results": [
+    {
+      "label": "explicit",
+      "nominal": 1000,
+      "drawCount": 1000,
+      "medianMs": 1.2000000001862645,
+      "p95Ms": 6.7999999998137355
+    },
+    {
+      "label": "explicit",
+      "nominal": 10000,
+      "drawCount": 10000,
+      "medianMs": 3.1000000000931323,
+      "p95Ms": 12.299999999813735
+    },
+    {
+      "label": "explicit",
+      "nominal": 100000,
+      "drawCount": 100000,
+      "medianMs": 38.6999999997206,
+      "p95Ms": 103.60000000009313
+    },
+    {
+      "label": "procedural",
+      "nominal": 1000,
+      "drawCount": 1000,
+      "medianMs": 1.599999999627471,
+      "p95Ms": 29.399999999906868
+    },
+    {
+      "label": "procedural",
+      "nominal": 100000,
+      "drawCount": 100000,
+      "medianMs": 3.1999999997206032,
+      "p95Ms": 31.40000000037253
+    },
+    {
+      "label": "procedural",
+      "nominal": 1000000,
+      "drawCount": 1000000,
+      "medianMs": 6.600000000093132,
+      "p95Ms": 10.899999999906868
+    },
+    {
+      "label": "accumulated",
+      "nominal": 1000000,
+      "drawCount": 100000,
+      "medianMs": 1.6000000000931323,
+      "p95Ms": 3.8000000002793968
+    },
+    {
+      "label": "accumulated",
+      "nominal": 100000000,
+      "drawCount": 100000,
+      "medianMs": 2.1999999997206032,
+      "p95Ms": 39.700000000186265
+    },
+    {
+      "label": "accumulated",
+      "nominal": 1000000000,
+      "drawCount": 100000,
+      "medianMs": 7.100000000093132,
+      "p95Ms": 36.39999999990687
+    },
+    {
+      "label": "accumulated",
+      "nominal": 8000000000,
+      "drawCount": 100000,
+      "medianMs": 2.2000000001862645,
+      "p95Ms": 5.2999999998137355
+    }
+  ],
+  "perceptual": [
+    {
+      "frames": 1,
+      "coverage": 0.018688151041666667,
+      "coverageGain": 1,
+      "uniqueIds": 100000
+    },
+    {
+      "frames": 4,
+      "coverage": 0.09086263020833334,
+      "coverageGain": 4.86204493990594,
+      "uniqueIds": 400000
+    },
+    {
+      "frames": 16,
+      "coverage": 0.24258463541666667,
+      "coverageGain": 12.980665389304999,
+      "uniqueIds": 1600000
+    },
+    {
+      "frames": 64,
+      "coverage": 0.3927880859375,
+      "coverageGain": 21.018028218080474,
+      "uniqueIds": 6400000
+    }
+  ],
+  "reference": [
+    -0.21711975722143595,
+    0.1396080508293192,
+    -0.7343209761580285
+  ]
+}

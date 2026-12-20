@@ -1,0 +1,34 @@
+{
+  "profile": "layout",
+  "url": "http://127.0.0.1:5173/?fx=layout",
+  "particleStats": {},
+  "tier": {
+    "tier": 0,
+    "tierName": "nokia",
+    "frameEwmaMs": 206.74023610528977,
+    "p50Ms": 216.60000000000002,
+    "p95Ms": 416.5999999999999,
+    "p99Ms": 1000,
+    "samples": 24
+  },
+  "wallMs": 3503,
+  "delta": {
+    "frames": 141,
+    "callbackMs": 841.8000000002794,
+    "longFrames": 0,
+    "longTasks": 17,
+    "longTaskMs": 2069
+  },
+  "perSecond": {
+    "frames": 40.25121324578932,
+    "callbackMs": 240.30830716536667,
+    "longFrames": 0,
+    "longTasks": 4.852983157293748,
+    "longTaskMs": 590.6365972023979
+  },
+  "callbackMsPerFrame": 5.970212765959428,
+  "longTaskMsPerSecond": 590.6365972023979,
+  "longTaskByContainer": {
+    "unknown": 26
+  }
+}

@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap');
+
+:root {
+  --bg: #050508;
+  --bg-soft: #0a0a10;
+  --panel: rgba(12, 12, 18, 0.72);
+  --ink: #f4f4f2;
+  --muted: #8d8d9a;
+  --line: rgba(255, 255, 255, 0.11);
+  --line-strong: rgba(255, 255, 255, 0.2);
+
+  --acid: #9dff36;
+  --cyan: #5ae6ff;
+  --violet: #c478ff;
+  --hot: #ff3d81;
+
+  --display: 'Syne', 'Arial Black', Impact, sans-serif;
+  --body: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --mono: 'Space Mono', 'Courier New', monospace;
+
+  --container: 1440px;
+  --pad: clamp(20px, 4vw, 64px);
+  --radius: 2px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-expo: cubic-bezier(0.87, 0, 0.13, 1);
+
+  /* live parameters driven by the Overdrive deck */
+  --chaos-speed: 1;
+  --density: 1;
+  --hue-deg: 0deg;
+  --glitch-rate: 1;
+  --glow: 1;
+  --velocity: 1;
+  --micro-speed: calc(1 / var(--chaos-speed));
+}

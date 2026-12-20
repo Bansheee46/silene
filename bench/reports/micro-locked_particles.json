@@ -1,0 +1,38 @@
+{
+  "profile": "locked_particles",
+  "url": "http://127.0.0.1:5173/?tier=3&fx=particles",
+  "particleStats": {
+    "drawnLastFrame": 33600,
+    "uniqueLinks": 0,
+    "frames": 37
+  },
+  "tier": {
+    "tier": 3,
+    "tierName": "high",
+    "frameEwmaMs": 16.7,
+    "p50Ms": 0,
+    "p95Ms": 0,
+    "p99Ms": 0,
+    "samples": 0
+  },
+  "wallMs": 3504,
+  "delta": {
+    "frames": 175,
+    "callbackMs": 914.7000000001863,
+    "longFrames": 0,
+    "longTasks": 25,
+    "longTaskMs": 1629
+  },
+  "perSecond": {
+    "frames": 49.94292237442922,
+    "callbackMs": 261.0445205479984,
+    "longFrames": 0,
+    "longTasks": 7.134703196347032,
+    "longTaskMs": 464.8972602739726
+  },
+  "callbackMsPerFrame": 5.226857142858207,
+  "longTaskMsPerSecond": 464.8972602739726,
+  "longTaskByContainer": {
+    "unknown": 43
+  }
+}

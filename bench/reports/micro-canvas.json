@@ -1,0 +1,34 @@
+{
+  "profile": "canvas",
+  "url": "http://127.0.0.1:5173/?fx=canvas",
+  "particleStats": {},
+  "tier": {
+    "tier": 0,
+    "tierName": "nokia",
+    "frameEwmaMs": 56.03796887579894,
+    "p50Ms": 50,
+    "p95Ms": 133.30000000000018,
+    "p99Ms": 466.6,
+    "samples": 100
+  },
+  "wallMs": 3503,
+  "delta": {
+    "frames": 449,
+    "callbackMs": 849.8999999999069,
+    "longFrames": 0,
+    "longTasks": 0,
+    "longTaskMs": 0
+  },
+  "perSecond": {
+    "frames": 128.17584927205252,
+    "callbackMs": 242.62061090491204,
+    "longFrames": 0,
+    "longTasks": 0,
+    "longTaskMs": 0
+  },
+  "callbackMsPerFrame": 1.892873051224737,
+  "longTaskMsPerSecond": 0,
+  "longTaskByContainer": {
+    "unknown": 6
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "profile": "locked_low_particles",
+  "url": "http://127.0.0.1:5173/?tier=1&fx=particles",
+  "particleStats": {
+    "drawnLastFrame": 2800,
+    "uniqueLinks": 2904,
+    "frames": 79
+  },
+  "tier": {
+    "tier": 1,
+    "tierName": "low",
+    "frameEwmaMs": 16.7,
+    "p50Ms": 0,
+    "p95Ms": 0,
+    "p99Ms": 0,
+    "samples": 0
+  },
+  "wallMs": 3503,
+  "delta": {
+    "frames": 371,
+    "callbackMs": 910.5,
+    "longFrames": 0,
+    "longTasks": 0,
+    "longTaskMs": 0
+  },
+  "perSecond": {
+    "frames": 105.90922066799887,
+    "callbackMs": 259.9200685127034,
+    "longFrames": 0,
+    "longTasks": 0,
+    "longTaskMs": 0
+  },
+  "callbackMsPerFrame": 2.454177897574124,
+  "longTaskMsPerSecond": 0,
+  "longTaskByContainer": {
+    "unknown": 5
+  }
+}

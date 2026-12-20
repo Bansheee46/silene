@@ -1,0 +1,20 @@
+{
+  "profile": "deferred",
+  "config": {
+    "url": "http://127.0.0.1:5173/",
+    "cpuRate": 1
+  },
+  "load": {
+    "fcp": 1284,
+    "fp": 708,
+    "lcp": 1284,
+    "lcpCount": 1
+  },
+  "nav": {
+    "domContentLoadedMs": 685.1999999997206,
+    "loadEventMs": 1125.6000000000931,
+    "resourceCount": 73,
+    "transferredBytes": 18900
+  },
+  "domNodes": 3263
+}

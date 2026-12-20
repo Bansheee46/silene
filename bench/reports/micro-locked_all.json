@@ -1,0 +1,38 @@
+{
+  "profile": "locked_all",
+  "url": "http://127.0.0.1:5173/?tier=3",
+  "particleStats": {
+    "drawnLastFrame": 33600,
+    "uniqueLinks": 0,
+    "frames": 11
+  },
+  "tier": {
+    "tier": 3,
+    "tierName": "high",
+    "frameEwmaMs": 16.7,
+    "p50Ms": 0,
+    "p95Ms": 0,
+    "p99Ms": 0,
+    "samples": 0
+  },
+  "wallMs": 3504,
+  "delta": {
+    "frames": 119,
+    "callbackMs": 1341.9999999981374,
+    "longFrames": 12,
+    "longTasks": 8,
+    "longTaskMs": 3352
+  },
+  "perSecond": {
+    "frames": 33.961187214611876,
+    "callbackMs": 382.9908675793771,
+    "longFrames": 3.4246575342465753,
+    "longTasks": 2.28310502283105,
+    "longTaskMs": 956.62100456621
+  },
+  "callbackMsPerFrame": 11.277310924354095,
+  "longTaskMsPerSecond": 956.62100456621,
+  "longTaskByContainer": {
+    "unknown": 17
+  }
+}

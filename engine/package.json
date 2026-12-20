@@ -1,0 +1,19 @@
+{
+  "name": "@silene/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Adaptive whole-page frame budget and virtualized particle field for high-density websites",
+  "exports": {
+    ".": "./index.mjs",
+    "./budget": "./core/budget.mjs",
+    "./tiers": "./core/tiers.mjs",
+    "./scheduler": "./core/scheduler.mjs",
+    "./runtime": "./runtime.mjs",
+    "./device": "./device.mjs",
+    "./field": "./particles/field.mjs",
+    "./signature": "./procedural/signature.mjs",
+    "./canvas2d": "./adapters/canvas2d.mjs"
+  },
+  "files": ["core", "particles", "procedural", "adapters", "index.mjs", "README.md"]
+}

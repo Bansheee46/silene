@@ -1,0 +1,274 @@
+/* ============================================================
+   MICRO-ANIMATION LAYER — 100+ situational loops on existing UI
+   All loops scale with --chaos-speed via --micro-speed.
+   Transform is avoided on elements already driven by GSAP.
+   ============================================================ */
+
+/* ---------- 00. Ambient specks (48 autonomous particles × 3 loops) ---------- */
+.specks { position: fixed; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.speck {
+  position: absolute;
+  display: block;
+  opacity: 0.42;
+  animation-name: speck-float;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  will-change: transform, opacity;
+}
+.speck--1 { animation-name: speck-float, speck-blink; }
+.speck--2 { animation-name: speck-float, speck-glow; }
+.speck--3 { animation-name: speck-float, speck-blink, speck-glow; }
+@keyframes speck-float { to { transform: translate(var(--drift), calc(var(--drift) * -1)) rotate(180deg); } }
+@keyframes speck-blink { 0%, 100% { opacity: 0.42; } 50% { opacity: 0.06; } }
+@keyframes speck-glow { 50% { filter: brightness(2.4); } }
+
+/* ---------- 01. Screen atmosphere ---------- */
+body::before { animation: micro-ambient-shift calc(18s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-ambient-shift { to { background-position: 60% 20%; } }
+
+.screen-fx__grid { animation-name: grid-drift, micro-grid-rotate; animation-duration: calc(30s * var(--micro-speed)), calc(21s * var(--micro-speed)); animation-timing-function: linear, ease-in-out; animation-iteration-count: infinite; animation-direction: normal, alternate; }
+@keyframes micro-grid-rotate { to { transform: rotate(0.8deg) scale(1.01); } }
+
+.screen-fx__scanlines { animation: micro-scan-roll-wobble calc(9s * var(--micro-speed)) linear infinite; }
+@keyframes micro-scan-roll-wobble {
+  0% { transform: translateY(0) skewX(0deg); }
+  50% { transform: translateY(12%) skewX(0.8deg); }
+  100% { transform: translateY(25%) skewX(0deg); }
+}
+
+.screen-fx__noise { animation-name: noise-shift, micro-noise-contrast; animation-duration: calc(0.45s * var(--micro-speed)), calc(3.1s * var(--micro-speed)); animation-timing-function: steps(4), ease-in-out; animation-iteration-count: infinite; }
+@keyframes micro-noise-contrast { 50% { filter: contrast(1.6) brightness(1.2); } }
+
+.screen-fx__vignette { animation: micro-vignette-breathe calc(7s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-vignette-breathe { to { opacity: 0.72; } }
+
+.plasma { animation: micro-plasma-zoom calc(26s * var(--micro-speed)) ease-in-out infinite alternate; }
+.plasma--fallback { animation: plasma-fallback 18s ease-in-out infinite alternate, micro-plasma-zoom calc(26s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-plasma-zoom { to { transform: scale(1.035); } }
+
+.particle-net { animation: micro-particle-opacity calc(5.5s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-particle-opacity { to { opacity: calc(0.34 * var(--glow)); } }
+
+/* ---------- 02. HUD + progress ---------- */
+.scroll-progress__bar { background-size: 200% 100%; animation: micro-progress-shimmer calc(2.4s * var(--micro-speed)) linear infinite; }
+@keyframes micro-progress-shimmer { to { background-position: 200% 0; } }
+.scroll-progress__value { animation: micro-progress-flicker calc(3.3s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-progress-flicker { 92%, 100% { opacity: 0.35; } }
+
+.cursor-dot { animation: micro-cursor-core calc(2.2s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-cursor-core { to { box-shadow: 0 0 22px 3px var(--cyan); } }
+.cursor-ring { animation: micro-cursor-dash calc(2.8s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-cursor-dash { to { border-width: 2px; border-style: dashed; } }
+
+.marquee__group { animation: micro-marquee-skew calc(6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-marquee-skew { to { transform: skewX(-1.2deg); } }
+.sector-flash__bars { animation: noise-shift calc(0.2s * var(--micro-speed)) steps(2) infinite, micro-flash-bars calc(1.1s * var(--micro-speed)) linear infinite; }
+@keyframes micro-flash-bars { to { filter: brightness(1.8); } }
+
+.hud { animation: micro-hud-breathe calc(6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-hud-breathe { to { box-shadow: 0 0 30px rgba(90,230,255,0.08); } }
+.hud__head { animation: micro-hud-head calc(3.7s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-hud-head { 94%, 100% { opacity: 0.45; } }
+.hud__label { animation: micro-hud-label calc(4.2s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-hud-label { to { letter-spacing: 0.24em; } }
+.hud__bars { animation: micro-hud-bars calc(2.6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-hud-bars { to { filter: hue-rotate(120deg) brightness(1.3); } }
+
+/* ---------- 03. Navigation ---------- */
+.nav__wordmark { animation: micro-brand-word calc(7s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-brand-word { to { transform: skewX(-2deg); letter-spacing: -0.02em; } }
+.nav__badge { animation: micro-brand-badge calc(4.4s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-brand-badge { 90%, 100% { opacity: 0.35; border-color: var(--acid); } }
+.nav__mark { animation: micro-mark-wobble calc(5.3s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-mark-wobble { to { transform: rotate(52deg) scale(1.06); } }
+.nav__link-index { animation: micro-nav-index calc(2.9s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-nav-index { 50% { opacity: 0.25; } }
+.nav__status { animation: micro-nav-status calc(5.1s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-nav-status { 95%, 100% { opacity: 0.5; } }
+.nav__clock { animation: micro-nav-clock calc(3.6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-nav-clock { to { text-shadow: 0 0 12px var(--cyan); } }
+.nav__overdrive:not(.is-on) { animation: micro-overdrive-border calc(3.2s * var(--micro-speed)) linear infinite alternate; }
+@keyframes micro-overdrive-border { to { border-color: var(--hot); box-shadow: inset 0 0 12px rgba(255,61,129,0.18); } }
+.nav__burger span { animation: micro-burger-idle calc(4.8s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-burger-idle { 50% { opacity: 0.55; } }
+.nav__cta .btn__arrow { animation: micro-nav-arrow calc(2.1s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-nav-arrow { to { transform: translateY(-3px); } }
+.nav__drawer-inner a { animation: micro-drawer-link calc(6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-drawer-link { to { opacity: 0.78; } }
+
+/* ---------- 04. Hero ---------- */
+.hero__eyebrow .pulse-dot { animation: pulse-dot 2s infinite, micro-eyebrow-dot calc(1.9s * var(--micro-speed)) linear infinite; }
+@keyframes micro-eyebrow-dot { to { transform: rotate(180deg); } }
+.hero__eyebrow-sep { animation: micro-eyebrow-sep calc(1.6s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-eyebrow-sep { 50% { opacity: 0.2; } }
+.hero__line-inner { animation: micro-title-float calc(8s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-title-float { to { text-shadow: 0 0 30px rgba(157,255,54,0.18); } }
+.hero__line--outline .hero__line-inner { animation: micro-outline-stroke calc(4.6s * var(--micro-speed)) linear infinite alternate; }
+@keyframes micro-outline-stroke { to { -webkit-text-stroke-color: rgba(157,255,54,0.75); } }
+.glitch__main { animation: micro-glitch-sweep calc(3.4s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-glitch-sweep { to { text-shadow: 2px 0 rgba(90,230,255,0.4), -2px 0 rgba(255,61,129,0.4); } }
+.hero__lead { animation: micro-lead-pulse calc(7.5s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-lead-pulse { to { opacity: 0.82; } }
+.btn--primary { animation: micro-primary-border calc(3.1s * var(--micro-speed)) linear infinite alternate; }
+@keyframes micro-primary-border { to { border-color: #ffffff; } }
+.btn--ghost { animation: micro-ghost-border calc(4.3s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-ghost-border { to { box-shadow: inset 0 0 22px rgba(90,230,255,0.1); } }
+.hero__actions .btn__arrow { animation: micro-btn-arrow-bob calc(1.7s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-btn-arrow-bob { to { transform: translateY(3px) rotate(8deg); } }
+.hero__stat-value { animation: micro-stat-jitter calc(5.9s * var(--micro-speed)) steps(1) infinite; }
+@keyframes micro-stat-jitter { 96%, 100% { transform: translateY(1px); opacity: 0.85; } }
+.hero__stat-label { animation: micro-stat-label calc(4.1s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-stat-label { 50% { opacity: 0.4; } }
+.hero__stat { background-size: 200% 200%; animation: micro-stat-bg calc(9s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-stat-bg { to { background-position: 100% 100%; } }
+.hero__orb-glow { animation: orb-breathe 6s ease-in-out infinite, micro-orb-hue calc(11s * var(--micro-speed)) linear infinite alternate; }
+@keyframes micro-orb-hue { to { filter: hue-rotate(90deg); } }
+.hero__orb-core { animation: orb-breathe 3.4s ease-in-out infinite, micro-orb-core-glow calc(2.7s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-orb-core-glow { to { box-shadow: 0 0 90px var(--cyan), 0 0 160px rgba(90,230,255,0.5); } }
+.hero__orb-ring { animation: micro-orb-ring-fade calc(6.4s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-orb-ring-fade { to { opacity: 0.62; } }
+.hero__chip { animation: micro-chip-border calc(3.8s * var(--micro-speed)) linear infinite alternate; }
+@keyframes micro-chip-border { to { border-color: rgba(157,255,54,0.55); } }
+.hero__ticker-inner { animation: micro-ticker-pulse calc(4.5s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-ticker-pulse { to { opacity: 0.55; } }
+.hero__scroll { animation: micro-scroll-bob calc(2.6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-scroll-bob { to { transform: translateY(4px); } }
+.hero__hud { animation: hud-blink 4s steps(2) infinite, micro-hud-corner calc(5.5s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-hud-corner { to { transform: scale(1.12); } }
+.hero__side { animation: micro-side-flicker calc(6.7s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-side-flicker { 93%, 100% { opacity: 0.35; } }
+
+/* ---------- 05. Manifesto ---------- */
+.manifesto__tape .marquee__group { animation: micro-tape-skew calc(5s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-tape-skew { to { transform: skewX(1.4deg) scaleY(1.08); } }
+.section-index::before { animation: micro-index-line calc(3.4s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-index-line { to { transform: scaleX(0.55); opacity: 0.5; } }
+.manifesto__line { animation: micro-line-wash calc(9s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-line-wash { to { opacity: 0.82; } }
+.manifesto__line em { animation: micro-em-glow calc(2.9s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-em-glow { to { text-shadow: 0 0 70px rgba(157,255,54,0.75); } }
+.manifesto__note-mark { animation: micro-note-mark calc(6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-note-mark { to { transform: rotate(35deg) scale(1.15); } }
+.manifesto__stamp { animation: stamp-spin 24s linear infinite, micro-stamp-dash calc(4.8s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-stamp-dash { to { border-color: rgba(90,230,255,0.5); } }
+
+/* ---------- 06. Features ---------- */
+.feature { animation: micro-feature-breathe calc(7s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-feature-breathe { to { box-shadow: 0 10px 40px rgba(0,0,0,0.35); filter: brightness(1.06); } }
+.feature::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--cyan), transparent); opacity: 0.5; animation: micro-feature-scan2 calc(3.7s * var(--micro-speed)) linear infinite; pointer-events: none; }
+@keyframes micro-feature-scan2 { 0% { top: 0; } 100% { top: 100%; } }
+.feature__num { animation: micro-feature-num calc(2.2s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-feature-num { 50% { opacity: 0.4; } }
+.feature__tag { animation: micro-feature-tag calc(4.9s * var(--micro-speed)) linear infinite alternate; }
+@keyframes micro-feature-tag { to { border-color: var(--acid); color: var(--acid); } }
+.feature__icon svg { animation: micro-feature-icon calc(6.1s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-feature-icon { to { transform: rotate(4deg) scale(1.05); } }
+.feature__icon-ring { animation: stamp-spin 12s linear infinite, micro-icon-ring-fade calc(3.3s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-icon-ring-fade { to { opacity: 0.35; } }
+.feature__title { animation: micro-feature-title calc(8.2s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-feature-title { to { letter-spacing: 0.01em; } }
+.feature__text { animation: micro-feature-text calc(6.8s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-feature-text { to { opacity: 0.7; } }
+.feature__link b { animation: micro-feature-link calc(2.4s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-feature-link { to { transform: translateX(3px); } }
+.feature__corner { animation: micro-feature-corner calc(3.9s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-feature-corner { 50% { opacity: 0.4; } }
+
+/* ---------- 07. Pipeline ---------- */
+.pipeline__node-ring--2 { animation: stamp-spin 4s linear infinite reverse, micro-node-ring2 calc(2.8s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-node-ring2 { to { opacity: 0.55; } }
+.pipeline__node-core { animation: micro-node-core calc(3.1s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-node-core { to { transform: scale(1.12); text-shadow: 0 0 20px var(--acid); } }
+.pipeline__node-stat { animation: micro-node-stat calc(2.7s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-node-stat { 50% { opacity: 0.45; } }
+.pipeline__rail-line { background-size: 200% 100%; animation: micro-rail-dash calc(3.6s * var(--micro-speed)) linear infinite; }
+@keyframes micro-rail-dash { to { background-position: 200% 0; } }
+.pipeline__packet { animation: micro-packet-glow calc(1.4s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-packet-glow { to { box-shadow: 0 0 24px 8px var(--hot), 0 0 70px 18px rgba(255,61,129,0.45); } }
+.pipeline__foot-item { background-size: 200% 200%; animation: micro-foot-sweep calc(8s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-foot-sweep { to { background-position: 100% 0; } }
+
+/* ---------- 08. Telemetry ---------- */
+.telemetry__scope-label { animation: micro-scope-label calc(3.5s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-scope-label { 50% { opacity: 0.4; } }
+.telemetry__scope-axis { animation: micro-scope-axis calc(5.2s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-scope-axis { to { opacity: 0.5; } }
+.telemetry__gauge-value { animation: micro-gauge-value calc(4.4s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-gauge-value { to { text-shadow: 0 0 26px rgba(157,255,54,0.45); } }
+.telemetry__gauge-track span { animation: micro-gauge-track calc(2.3s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-gauge-track { to { filter: brightness(1.6); } }
+.telemetry__log-line { animation: micro-log-in calc(0.45s * var(--micro-speed)) ease-out both; }
+@keyframes micro-log-in { from { transform: translateX(-12px); opacity: 0; } }
+.telemetry__log-head span { animation: micro-log-head calc(2.8s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-log-head { to { transform: translateY(2px); } }
+.telemetry__dashboard { animation: micro-dashboard-border calc(6.3s * var(--micro-speed)) linear infinite alternate; }
+@keyframes micro-dashboard-border { to { border-color: rgba(157,255,54,0.3); } }
+
+/* ---------- 09. Overdrive deck ---------- */
+.deck__head { animation: micro-deck-head calc(4.6s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-deck-head { 95%, 100% { opacity: 0.55; } }
+.deck__knob input[type='range']::-webkit-slider-thumb { animation: micro-knob-thumb calc(2.2s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-knob-thumb { to { box-shadow: 0 0 22px 3px var(--acid); } }
+.deck__knob-scale i { animation: micro-knob-scale calc(3.8s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-knob-scale { to { transform: scaleY(1.8); background: var(--acid); } }
+.deck__btn { animation: micro-deck-btn calc(5.4s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-deck-btn { to { box-shadow: inset 0 0 18px rgba(90,230,255,0.1); } }
+.deck__readout span { animation: micro-readout calc(7.1s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-readout { 90%, 100% { opacity: 0.35; } }
+.overdrive__console-big { animation: console-jitter 3s steps(1) infinite, micro-console-grad calc(4.3s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-console-grad { to { text-shadow: -4px 0 var(--hot), 4px 0 var(--acid); } }
+.overdrive__console-lines span { animation: line-sweep 4s linear infinite, micro-console-lines calc(2.9s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-console-lines { to { opacity: 0.4; } }
+.matrix-rain { animation: micro-matrix calc(9s * var(--micro-speed)) linear infinite alternate; }
+@keyframes micro-matrix { to { filter: hue-rotate(140deg); } }
+
+/* ---------- 10. Benchmarks ---------- */
+.bench__bar-fill { background-size: 200% 100%; animation: micro-bar-shimmer calc(3.3s * var(--micro-speed)) linear infinite; }
+@keyframes micro-bar-shimmer { to { background-position: 200% 0; } }
+.bench__row-value { animation: micro-row-value calc(5.7s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-row-value { to { text-shadow: 0 0 16px rgba(90,230,255,0.5); } }
+.bench__verdict-value { animation: micro-verdict-glow calc(3.9s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-verdict-glow { to { text-shadow: 0 0 80px rgba(157,255,54,0.6); } }
+.bench__verdict-grid div { animation: micro-verdict-cell calc(6.5s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-verdict-cell { to { filter: brightness(1.35); } }
+.bench__cell { background-size: 200% 200%; animation: micro-table-sweep calc(11s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-table-sweep { to { background-position: 100% 0; } }
+
+/* ---------- 11. CTA ---------- */
+.cta__aurora { animation: stamp-spin 30s linear infinite, micro-aurora-scale calc(10s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-aurora-scale { to { filter: blur(110px) brightness(1.4); } }
+.cta__rings span:nth-child(2) { animation: micro-rings-alt calc(5.8s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-rings-alt { to { opacity: 0.5; } }
+.cta__rings span:nth-child(3) { animation: micro-rings-alt2 calc(7.3s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-rings-alt2 { to { opacity: 0.35; } }
+.cta__title > span { animation: micro-cta-skew calc(8.4s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-cta-skew { to { transform: skewX(-1deg); } }
+.cta__form input:not(:focus) { animation: micro-form-input calc(4.7s * var(--micro-speed)) linear infinite alternate; }
+@keyframes micro-form-input { to { border-color: rgba(157,255,54,0.45); } }
+.cta__fine { animation: micro-fine calc(3.2s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-fine { 50% { opacity: 0.45; } }
+
+/* ---------- 12. Footer ---------- */
+.footer__ribbon-item { animation: micro-ribbon-bob calc(2.5s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-ribbon-bob { to { transform: translateY(2px); } }
+.footer__logo { animation: micro-footer-logo calc(5.6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-footer-logo { to { text-shadow: 0 0 40px rgba(157,255,54,0.35); } }
+.footer__socials a { animation: micro-social-wobble calc(4.2s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-social-wobble { to { filter: brightness(1.5); } }
+.footer__col a { animation: micro-footer-link calc(7.7s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-footer-link { to { opacity: 0.6; } }
+.footer__form input { animation: micro-caret calc(1.1s * var(--micro-speed)) steps(2) infinite; }
+@keyframes micro-caret { 50% { border-bottom-color: var(--acid); } }
+.footer__bottom-status .pulse-dot { animation: pulse-dot 2s infinite, micro-bottom-dot calc(3.1s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-bottom-dot { to { transform: scale(1.4); } }
+.footer__bottom { animation: micro-bottom-text calc(9.6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-bottom-text { to { opacity: 0.72; } }
+.footer__form button { animation: micro-form-arrow calc(2.2s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-form-arrow { to { transform: translateX(4px); } }
+
+/* ---------- 13. Split chars + reveals ---------- */
+.split__char:nth-child(5n) { animation: char-drift 5s ease-in-out infinite, micro-split-color calc(6s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-split-color { to { color: var(--cyan); } }
+[data-reveal-item] { animation: micro-reveal-breathe calc(12s * var(--micro-speed)) ease-in-out infinite alternate; }
+@keyframes micro-reveal-breathe { to { text-shadow: 0 0 18px rgba(255,255,255,0.12); } }
