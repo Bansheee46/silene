@@ -99,4 +99,9 @@ node bench/portability-run.mjs   # engine package on a bare, framework-free page
 
 ## Лицензия
 
-Apache License 2.0 — см. [LICENSE](LICENSE) и [NOTICE](NOTICE). © 2026 Bansheebbyy
+Apache License 2.0 — см. [LICENSE](LICENSE) и [NOTICE](NOTICE).
+
+---
+
+Сделано в [**Bansheebbyy**](https://bansheee46.github.io/Bansheebbyy/) — digital-студия уютных интерфейсов · 2026  
+[GitHub](https://github.com/Bansheee46) · [Все проекты](https://github.com/Bansheee46?tab=repositories)
